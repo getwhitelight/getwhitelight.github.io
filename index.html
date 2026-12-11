@@ -39,12 +39,12 @@
   .hero { padding: 4rem 0 5rem; }
   .lamps { display: flex; gap: clamp(1rem, 4vw, 2rem); margin-bottom: 3rem; }
   .lamp {
-    width: clamp(56px, 11vw, 96px); aspect-ratio: 1; border-radius: 50%;
+    width: clamp(56px, 11vw, 96px); aspect-ratio: 1; border-radius: 22%; /* eckig wie im Logo, nie rund */
     background: var(--off);
     transition: background-color .35s ease, box-shadow .35s ease;
   }
-  .lamp.white { background: radial-gradient(circle at 50% 45%, #fff, var(--lamp) 70%); box-shadow: 0 0 40px 6px rgb(244 246 248 / .35); }
-  .lamp.red { background: radial-gradient(circle at 50% 45%, #ff9a9d, var(--red) 70%); box-shadow: 0 0 40px 6px rgb(240 85 90 / .4); }
+  .lamp.white { background: #fff; box-shadow: 0 0 40px 6px rgb(244 246 248 / .35); }
+  .lamp.red { background: var(--red); box-shadow: 0 0 40px 6px rgb(240 85 90 / .4); }
 
   h1 { font-weight: 600; font-size: clamp(2.6rem, 8vw, 5.5rem); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 1.5rem; max-width: 12ch; }
   .lede { font-size: 1.25rem; color: var(--dim); max-width: 34rem; margin: 0 0 2.5rem; }
